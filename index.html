@@ -5,6 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>First Light Gifting — Boutique Coastal Gift Baskets · Ocean City, MD</title>
   <meta name="description" content="Elevated coastal gift baskets curated by Gaya in Ocean City, Maryland. Hand-delivered to condos, hotels, and homes across OCMD, West OC, Ocean Pines, and Berlin." />
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+  <meta property="og:title" content="First Light Gifting — Boutique Coastal Gift Baskets · Ocean City, MD" />
+  <meta property="og:description" content="Elevated coastal gift baskets curated by Gaya in Ocean City, Maryland. Hand-delivered across OCMD, West OC, Ocean Pines, and Berlin." />
+  <meta property="og:type" content="website" />
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -76,13 +80,38 @@
       background: radial-gradient(circle at 35% 32%, #EBAC8B, #C97E58 68%, #A65E3B 100%);
       box-shadow: inset 0 1px 2px rgba(255,255,255,0.35), 0 3px 6px rgba(59,46,38,0.25);
     }
+    .card-shadow-hover {
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease;
+    }
+    .card-shadow-hover:hover {
+      transform: translateY(-4px);
+      border-color: #C9BCAE;
+    }
+    button:active {
+      transform: scale(0.985);
+    }
+    button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+      outline: 2px solid rgba(223, 154, 118, 0.75);
+      outline-offset: 2px;
+    }
+    #cartItems::-webkit-scrollbar { width: 6px; }
+    #cartItems::-webkit-scrollbar-track { background: #F7F3EC; }
+    #cartItems::-webkit-scrollbar-thumb { background: #D8CFC2; border-radius: 9999px; }
+    #cartItems::-webkit-scrollbar-thumb:hover { background: #BBAEA0; }
+    h1, h2 { text-wrap: balance; }
+    .hero-card-glow {
+      box-shadow: 0 24px 60px -24px rgba(27, 42, 56, 0.18), 0 1px 0 rgba(255,255,255,0.8) inset;
+    }
+    .header-scrolled {
+      box-shadow: 0 6px 24px -16px rgba(27, 42, 56, 0.22);
+    }
   </style>
 </head>
 <body class="bg-linen text-navy antialiased selection:bg-apricot/30 selection:text-navy">
 
   <!-- Announcement Bar -->
   <div class="bg-navy text-linen text-xs tracking-[0.12em] uppercase py-2.5 px-4 text-center">
-    <span>Hand-Delivered Across Ocean City, MD &amp; West OC &nbsp;·&nbsp; Open Sundays for Condo Check-Ins &nbsp;·&nbsp; Code <strong class="text-apricot">FIRSTLIGHT10</strong> for 10% Off</span>
+    <span class="leading-relaxed">Hand-Delivered Across Ocean City, MD &amp; West OC <span class="opacity-50 mx-1.5">·</span> Open Sundays for Condo Check-Ins <span class="opacity-50 mx-1.5">·</span> Code <strong class="text-apricot font-semibold">FIRSTLIGHT10</strong> for 10% Off</span>
   </div>
 
   <!-- Navigation -->
@@ -196,7 +225,7 @@
 
         <!-- Hero Visual Showcase -->
         <div class="lg:col-span-6">
-          <div class="relative bg-cream rounded-3xl border border-driftwood/90 p-5 sm:p-7 card-shadow">
+          <div class="relative bg-cream/95 backdrop-blur-xs rounded-3xl border border-driftwood/90 p-5 sm:p-7 hero-card-glow">
             <div class="flex items-center justify-between mb-4">
               <span class="text-[11px] uppercase tracking-[0.16em] text-muted font-medium">Signature Presentation</span>
               <div class="inline-flex rounded-full bg-linen border border-driftwood p-0.5 text-[11px] font-medium">
@@ -1641,6 +1670,14 @@
         document.getElementById('partnerFormBody').classList.add('hidden');
         document.getElementById('partnerSuccess').classList.remove('hidden');
       });
+
+      // Sticky header elevation on scroll
+      const siteHeader = document.querySelector('header');
+      if (siteHeader) {
+        const onScroll = () => siteHeader.classList.toggle('header-scrolled', window.scrollY > 12);
+        window.addEventListener('scroll', onScroll, { passive: true });
+        onScroll();
+      }
 
       // FAQ Accordion
       document.getElementById('faqList').addEventListener('click', (e) => {
