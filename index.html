@@ -102,6 +102,20 @@
     .hero-card-glow {
       box-shadow: 0 24px 60px -24px rgba(27, 42, 56, 0.18), 0 1px 0 rgba(255,255,255,0.8) inset;
     }
+    .arch-frame {
+      border-radius: 9999px 9999px 28px 28px;
+      background: linear-gradient(180deg, #FBE7D6 0%, #F7F3EC 55%, #E6EEEC 100%);
+      box-shadow: 0 22px 50px -22px rgba(27, 42, 56, 0.22), inset 0 1px 0 rgba(255,255,255,0.85);
+    }
+    .gold-rule {
+      background: linear-gradient(90deg, transparent, #DF9A76, transparent);
+      height: 1px;
+    }
+    .hero-headline-accent {
+      background: linear-gradient(120deg, #C97E58 0%, #DF9A76 55%, #B86F4B 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
     .header-scrolled {
       box-shadow: 0 6px 24px -16px rgba(27, 42, 56, 0.22);
     }
@@ -130,8 +144,11 @@
           <path d="M16 44 C22 42, 28 46, 36 44 C41 42.7, 45 43.2, 48 44" stroke="#9DB5B2" stroke-width="1.5" stroke-linecap="round" />
         </svg>
         <div class="leading-none">
-          <div class="font-display text-2xl sm:text-[26px] font-semibold tracking-[0.06em] text-navy uppercase">First Light</div>
-          <div class="text-[9.5px] tracking-[0.22em] text-muted uppercase mt-1">Gifting by Gaya &nbsp;·&nbsp; Ocean City, MD</div>
+          <div class="font-display text-[23px] sm:text-[28px] font-semibold tracking-[0.04em] text-navy flex items-baseline gap-1.5">
+            <span class="uppercase">First Light</span>
+            <span class="italic font-medium text-apricotDark text-[19px] sm:text-[22px] tracking-normal">by Gaya</span>
+          </div>
+          <div class="text-[9.5px] tracking-[0.22em] text-espresso/70 uppercase mt-1 font-medium">Coastal Gifting &nbsp;·&nbsp; Ocean City, MD</div>
         </div>
       </a>
 
@@ -179,14 +196,161 @@
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24 grid lg:grid-cols-12 gap-12 items-center relative z-10">
         <!-- Hero Copy -->
         <div class="lg:col-span-6 space-y-6">
-          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-cream border border-driftwood text-[11px] font-medium tracking-[0.14em] uppercase text-espresso">
-            <span class="w-1.5 h-1.5 rounded-full bg-apricot"></span>
-            Ocean City, Maryland &nbsp;·&nbsp; Curated by Gaya
+          <div class="inline-flex items-center gap-3 pr-4 pl-1.5 py-1.5 rounded-full bg-cream border border-apricot/60 shadow-sm">
+            <span class="w-9 h-9 rounded-full overflow-hidden shrink-0 ring-2 ring-apricot/50"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" class="w-full h-full" role="img" aria-label="2D editorial illustration of Gaya, founder of First Light Gifting">
+  <defs>
+    <linearGradient id="gayaHero_bgSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FBE7D6"/>
+      <stop offset="55%" stop-color="#F7F3EC"/>
+      <stop offset="100%" stop-color="#DFEAE8"/>
+    </linearGradient>
+    <radialGradient id="gayaHero_sunHalo" cx="50%" cy="38%" r="42%">
+      <stop offset="0%" stop-color="#DF9A76" stop-opacity="0.52"/>
+      <stop offset="65%" stop-color="#F2C7A9" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#F7F3EC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gayaHero_hairGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3A2B24"/>
+      <stop offset="55%" stop-color="#221915"/>
+      <stop offset="100%" stop-color="#17100D"/>
+    </linearGradient>
+    <linearGradient id="gayaHero_skinGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E5AE85"/>
+      <stop offset="65%" stop-color="#D79A70"/>
+      <stop offset="100%" stop-color="#C8875E"/>
+    </linearGradient>
+    <clipPath id="gayaHero_circleClip">
+      <circle cx="180" cy="180" r="168"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer frame -->
+  <circle cx="180" cy="180" r="176" fill="#FDFBF7" stroke="#DF9A76" stroke-width="2.5"/>
+  <g clip-path="url(#gayaHero_circleClip)">
+    <rect class="w-full h-full" fill="url(#gayaHero_bgSky)"/>
+    <!-- Sunrise glow & horizon waves -->
+    <circle cx="180" cy="138" r="126" fill="url(#gayaHero_sunHalo)"/>
+    <circle cx="180" cy="138" r="78" fill="#F2C09C" fill-opacity="0.28"/>
+    <path d="M0 245 Q90 232 180 245 T360 245 L360 360 L0 360 Z" fill="#C9DCD9" fill-opacity="0.48"/>
+    <path d="M0 272 Q90 262 180 272 T360 272 L360 360 L0 360 Z" fill="#9DB5B2" fill-opacity="0.34"/>
+
+    <!-- Subtle botanical eucalyptus sprigs -->
+    <g fill="#8DA8A4" fill-opacity="0.65">
+      <ellipse cx="62" cy="198" rx="14" ry="7" transform="rotate(-38 62 198)"/>
+      <ellipse cx="76" cy="176" rx="12" ry="6" transform="rotate(-24 76 176)"/>
+      <ellipse cx="52" cy="224" rx="13" ry="6.5" transform="rotate(-48 52 224)"/>
+      <ellipse cx="298" cy="194" rx="14" ry="7" transform="rotate(38 298 194)"/>
+      <ellipse cx="284" cy="172" rx="12" ry="6" transform="rotate(24 284 172)"/>
+      <ellipse cx="308" cy="220" rx="13" ry="6.5" transform="rotate(48 308 220)"/>
+    </g>
+    <path d="M46 250 Q58 205 84 162" stroke="#6E8E89" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <path d="M314 248 Q302 204 276 160" stroke="#6E8E89" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+    <!-- Back long flowing dark hair -->
+    <path d="M112 146 C96 196, 94 252, 118 292 L242 292 C266 252, 264 196, 248 146 C236 92, 124 92, 112 146 Z" fill="url(#gayaHero_hairGrad)"/>
+
+    <!-- Shoulders / Coastal Cream Linen Dress + Navy Trim -->
+    <path d="M98 352 C102 288, 134 258, 180 258 C226 258, 258 288, 262 352 Z" fill="#FDFBF7" stroke="#D8CFC2" stroke-width="2"/>
+    <!-- Soft Sea-Glass Linen Wrap Shawl / Apron Straps -->
+    <path d="M138 262 L152 352 M222 262 L208 352" stroke="#9DB5B2" stroke-width="11" stroke-linecap="round"/>
+    <path d="M148 264 L180 296 L212 264" fill="#FDFBF7" stroke="#D8CFC2" stroke-width="1.5"/>
+
+    <!-- Neck -->
+    <rect x="163" y="218" width="34" height="46" rx="14" fill="#CE8E64"/>
+    <path d="M163 226 Q180 238 197 226 L197 238 Q180 248 163 238 Z" fill="#B97A52" fill-opacity="0.35"/>
+
+    <!-- Delicate Pearl / Sampaguita Earrings -->
+    <circle cx="127" cy="186" r="5" fill="#FDFBF7" stroke="#DF9A76" stroke-width="1.2"/>
+    <circle cx="233" cy="186" r="5" fill="#FDFBF7" stroke="#DF9A76" stroke-width="1.2"/>
+
+    <!-- Ears -->
+    <ellipse cx="128" cy="168" rx="9" ry="13" fill="#D2936A"/>
+    <ellipse cx="232" cy="168" rx="9" ry="13" fill="#D2936A"/>
+
+    <!-- Face (warm Filipina features) -->
+    <path d="M132 146 C132 106, 228 106, 228 146 C228 188, 208 222, 180 222 C152 222, 132 188, 132 146 Z" fill="url(#gayaHero_skinGrad)"/>
+
+    <!-- Soft Rosy Sunrise Blush -->
+    <ellipse cx="152" cy="182" rx="12" ry="6.5" fill="#DF8A70" fill-opacity="0.38"/>
+    <ellipse cx="208" cy="182" rx="12" ry="6.5" fill="#DF8A70" fill-opacity="0.38"/>
+
+    <!-- Expressive Arched Brows -->
+    <path d="M145 148 Q158 140 170 146" stroke="#241914" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+    <path d="M190 146 Q202 140 215 148" stroke="#241914" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+
+    <!-- Warm Smiling Almond Eyes -->
+    <ellipse cx="158" cy="162" rx="7.5" ry="6.2" fill="#231814"/>
+    <ellipse cx="202" cy="162" rx="7.5" ry="6.2" fill="#231814"/>
+    <path d="M148 159 Q158 152 168 159" stroke="#18100C" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    <path d="M192 159 Q202 152 212 159" stroke="#18100C" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    <circle cx="160.5" cy="159.5" r="2.2" fill="#FFFFFF"/>
+    <circle cx="204.5" cy="159.5" r="2.2" fill="#FFFFFF"/>
+
+    <!-- Gentle Nose -->
+    <path d="M180 167 Q175 180 180 184 Q185 186 187 183" stroke="#B6744C" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+    <!-- Joyful Warm Smile -->
+    <path d="M164 195 Q180 209 196 195" stroke="#9D4E42" stroke-width="3" fill="#FDFBF7" stroke-linecap="round"/>
+    <path d="M164 195 Q180 201 196 195" stroke="#B85C4E" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+
+    <!-- Sweeping Side-Parted Hair Front -->
+    <path d="M126 154 C122 108, 152 84, 184 86 C218 88, 240 112, 234 156 C224 128, 206 116, 178 118 C154 120, 138 134, 126 154 Z" fill="url(#gayaHero_hairGrad)"/>
+    <!-- Subtle sunlit hair highlight -->
+    <path d="M148 104 Q176 92 206 106" stroke="#6E4E3D" stroke-width="3" stroke-opacity="0.45" fill="none" stroke-linecap="round"/>
+    <!-- Tiny ivory sampaguita blossom tucked behind ear -->
+    <g transform="translate(226, 132)">
+      <circle cx="0" cy="-5" r="4.2" fill="#FDFBF7"/>
+      <circle cx="5" cy="-1" r="4.2" fill="#FDFBF7"/>
+      <circle cx="3" cy="5" r="4.2" fill="#FDFBF7"/>
+      <circle cx="-3" cy="5" r="4.2" fill="#FDFBF7"/>
+      <circle cx="-5" cy="-1" r="4.2" fill="#FDFBF7"/>
+      <circle cx="0" cy="0" r="2.6" fill="#DF9A76"/>
+    </g>
+
+    <!-- Arms holding woven gift basket -->
+    <path d="M116 290 C110 318, 122 336, 146 332" stroke="#D79A70" stroke-width="18" fill="none" stroke-linecap="round"/>
+    <path d="M244 290 C250 318, 238 336, 214 332" stroke="#D79A70" stroke-width="18" fill="none" stroke-linecap="round"/>
+
+    <!-- Cute Mini Coastal Gift Basket in Gaya's Hands -->
+    <g transform="translate(132, 274)">
+      <!-- Tissue paper -->
+      <path d="M14 26 L4 4 L28 16 Z" fill="#FDFBF7" stroke="#D8CFC2" stroke-width="1"/>
+      <path d="M46 22 L52 0 L72 22 Z" fill="#E6EEEC" stroke="#C5D5D2" stroke-width="1"/>
+      <path d="M68 26 L88 6 L84 30 Z" fill="#FDFBF7" stroke="#D8CFC2" stroke-width="1"/>
+      <!-- Mini bottle & choc -->
+      <rect x="30" y="6" width="14" height="28" rx="3" fill="#2D4D3E"/>
+      <rect x="30" y="4" width="14" height="6" rx="1.5" fill="#DF9A76"/>
+      <rect x="52" y="14" width="22" height="18" rx="2" fill="#3B2E26"/>
+      <!-- Basket body -->
+      <path d="M4 26 L92 26 L80 62 C78 65, 74 67, 68 67 L28 67 C22 67, 18 65, 16 62 Z" fill="#C49A6E" stroke="#7B5939" stroke-width="1.6"/>
+      <rect x="0" y="22" width="96" height="9" rx="4.5" fill="#D4AC80" stroke="#7B5939" stroke-width="1.4"/>
+      <line x1="10" y1="38" x2="86" y2="38" stroke="#7B5939" stroke-opacity="0.45" stroke-width="1.2"/>
+      <line x1="14" y1="50" x2="82" y2="50" stroke="#7B5939" stroke-opacity="0.45" stroke-width="1.2"/>
+      <!-- Navy ribbon + bow -->
+      <rect x="6" y="28" width="84" height="5" fill="#1B2A38"/>
+      <g transform="translate(48, 30)">
+        <path d="M0 0 C-10 -8, -16 -1, -10 5 C-5 7, -2 2, 0 0 Z" fill="#1B2A38"/>
+        <path d="M0 0 C10 -8, 16 -1, 10 5 C5 7, 2 2, 0 0 Z" fill="#1B2A38"/>
+        <circle cx="0" cy="0" r="3" fill="#DF9A76"/>
+      </g>
+    </g>
+
+    <!-- Hands gently clasping basket sides -->
+    <ellipse cx="136" cy="316" rx="9" ry="7" fill="#D99E74"/>
+    <ellipse cx="224" cy="316" rx="9" ry="7" fill="#D99E74"/>
+  </g>
+  <circle cx="180" cy="180" r="168" fill="none" stroke="#1B2A38" stroke-width="1.8" stroke-opacity="0.85"/>
+</svg>
+</span>
+            <div class="leading-tight">
+              <div class="text-[11px] font-bold tracking-[0.14em] uppercase text-navy">Gifting by Gaya</div>
+              <div class="text-[10.5px] text-apricotDark font-medium">Hand-Curated in Ocean City, MD</div>
+            </div>
           </div>
 
-          <h1 class="font-display text-5xl sm:text-6xl lg:text-[66px] leading-[1.03] font-medium text-navy">
-            Coastal gifting,<br />
-            <span class="italic font-normal text-apricotDark">warmed by sunrise.</span>
+          <h1 class="font-display text-5xl sm:text-6xl lg:text-[68px] leading-[1.02] font-medium text-navy">
+            Gifting by Gaya,<br />
+            <span class="italic font-medium hero-headline-accent">warmed by sunrise.</span>
           </h1>
 
           <p class="text-base sm:text-lg text-espresso/85 leading-relaxed max-w-xl">
@@ -422,6 +586,11 @@
           <span class="text-driftwood">·</span>
           <span>Bee Inspired Goods</span>
         </div>
+        <div class="gold-rule max-w-xs mx-auto my-6"></div>
+        <p class="text-center font-display italic text-xl sm:text-2xl text-espresso/85 max-w-2xl mx-auto leading-relaxed">
+          “Every basket leaves our table the way I’d hand it to family — wrapped crisp, tied neat, and warmed by morning light.”
+          <span class="not-italic block text-[11px] font-sans uppercase tracking-[0.2em] text-apricotDark font-semibold mt-2">— Gaya, Founder</span>
+        </p>
       </div>
     </section>
 
@@ -774,17 +943,157 @@
     <section id="story" class="py-16 sm:py-24 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid md:grid-cols-12 gap-10 items-center">
         <div class="md:col-span-5">
-          <div class="bg-cream rounded-3xl border border-driftwood p-8 text-center card-shadow">
-            <svg viewBox="0 0 180 180" class="w-36 h-36 mx-auto mb-4" xmlns="http://www.w3.org/2000/svg">
-              <circle cx="90" cy="90" r="82" fill="#F7F3EC" stroke="#D8CFC2" stroke-width="1.5"/>
-              <circle cx="90" cy="90" r="68" fill="none" stroke="#1B2A38" stroke-width="1"/>
-              <path d="M46 102 A44 44 0 0 1 134 102" fill="#DF9A76" fill-opacity="0.28" stroke="#DF9A76" stroke-width="2"/>
-              <path d="M36 102 C56 94, 74 110, 90 102 C106 94, 124 110, 144 102" stroke="#1B2A38" stroke-width="2" fill="none" stroke-linecap="round"/>
-              <path d="M48 118 C64 112, 78 124, 96 118 C110 113, 122 115, 132 118" stroke="#9DB5B2" stroke-width="2" fill="none" stroke-linecap="round"/>
-              <text x="90" y="142" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="14" letter-spacing="3" fill="#1B2A38">EST. 2027</text>
-            </svg>
-            <div class="font-display text-2xl text-navy">Curated by Gaya</div>
-            <div class="text-xs uppercase tracking-[0.16em] text-muted mt-1">Founder · Ocean City, Maryland</div>
+          <div class="arch-frame border border-driftwood p-7 sm:p-8 text-center relative">
+            <span class="inline-block px-3 py-1 rounded-full bg-cream/90 border border-apricot/50 text-[10px] uppercase tracking-[0.2em] font-semibold text-apricotDark mb-4">Meet the Founder</span>
+            <div class="w-56 h-56 sm:w-64 sm:h-64 mx-auto mb-5 drop-shadow-sm">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" class="w-full h-full" role="img" aria-label="2D editorial illustration of Gaya, founder of First Light Gifting">
+  <defs>
+    <linearGradient id="gayaStory_bgSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FBE7D6"/>
+      <stop offset="55%" stop-color="#F7F3EC"/>
+      <stop offset="100%" stop-color="#DFEAE8"/>
+    </linearGradient>
+    <radialGradient id="gayaStory_sunHalo" cx="50%" cy="38%" r="42%">
+      <stop offset="0%" stop-color="#DF9A76" stop-opacity="0.52"/>
+      <stop offset="65%" stop-color="#F2C7A9" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#F7F3EC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gayaStory_hairGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3A2B24"/>
+      <stop offset="55%" stop-color="#221915"/>
+      <stop offset="100%" stop-color="#17100D"/>
+    </linearGradient>
+    <linearGradient id="gayaStory_skinGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E5AE85"/>
+      <stop offset="65%" stop-color="#D79A70"/>
+      <stop offset="100%" stop-color="#C8875E"/>
+    </linearGradient>
+    <clipPath id="gayaStory_circleClip">
+      <circle cx="180" cy="180" r="168"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer frame -->
+  <circle cx="180" cy="180" r="176" fill="#FDFBF7" stroke="#DF9A76" stroke-width="2.5"/>
+  <g clip-path="url(#gayaStory_circleClip)">
+    <rect class="w-full h-full" fill="url(#gayaStory_bgSky)"/>
+    <!-- Sunrise glow & horizon waves -->
+    <circle cx="180" cy="138" r="126" fill="url(#gayaStory_sunHalo)"/>
+    <circle cx="180" cy="138" r="78" fill="#F2C09C" fill-opacity="0.28"/>
+    <path d="M0 245 Q90 232 180 245 T360 245 L360 360 L0 360 Z" fill="#C9DCD9" fill-opacity="0.48"/>
+    <path d="M0 272 Q90 262 180 272 T360 272 L360 360 L0 360 Z" fill="#9DB5B2" fill-opacity="0.34"/>
+
+    <!-- Subtle botanical eucalyptus sprigs -->
+    <g fill="#8DA8A4" fill-opacity="0.65">
+      <ellipse cx="62" cy="198" rx="14" ry="7" transform="rotate(-38 62 198)"/>
+      <ellipse cx="76" cy="176" rx="12" ry="6" transform="rotate(-24 76 176)"/>
+      <ellipse cx="52" cy="224" rx="13" ry="6.5" transform="rotate(-48 52 224)"/>
+      <ellipse cx="298" cy="194" rx="14" ry="7" transform="rotate(38 298 194)"/>
+      <ellipse cx="284" cy="172" rx="12" ry="6" transform="rotate(24 284 172)"/>
+      <ellipse cx="308" cy="220" rx="13" ry="6.5" transform="rotate(48 308 220)"/>
+    </g>
+    <path d="M46 250 Q58 205 84 162" stroke="#6E8E89" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <path d="M314 248 Q302 204 276 160" stroke="#6E8E89" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+    <!-- Back long flowing dark hair -->
+    <path d="M112 146 C96 196, 94 252, 118 292 L242 292 C266 252, 264 196, 248 146 C236 92, 124 92, 112 146 Z" fill="url(#gayaStory_hairGrad)"/>
+
+    <!-- Shoulders / Coastal Cream Linen Dress + Navy Trim -->
+    <path d="M98 352 C102 288, 134 258, 180 258 C226 258, 258 288, 262 352 Z" fill="#FDFBF7" stroke="#D8CFC2" stroke-width="2"/>
+    <!-- Soft Sea-Glass Linen Wrap Shawl / Apron Straps -->
+    <path d="M138 262 L152 352 M222 262 L208 352" stroke="#9DB5B2" stroke-width="11" stroke-linecap="round"/>
+    <path d="M148 264 L180 296 L212 264" fill="#FDFBF7" stroke="#D8CFC2" stroke-width="1.5"/>
+
+    <!-- Neck -->
+    <rect x="163" y="218" width="34" height="46" rx="14" fill="#CE8E64"/>
+    <path d="M163 226 Q180 238 197 226 L197 238 Q180 248 163 238 Z" fill="#B97A52" fill-opacity="0.35"/>
+
+    <!-- Delicate Pearl / Sampaguita Earrings -->
+    <circle cx="127" cy="186" r="5" fill="#FDFBF7" stroke="#DF9A76" stroke-width="1.2"/>
+    <circle cx="233" cy="186" r="5" fill="#FDFBF7" stroke="#DF9A76" stroke-width="1.2"/>
+
+    <!-- Ears -->
+    <ellipse cx="128" cy="168" rx="9" ry="13" fill="#D2936A"/>
+    <ellipse cx="232" cy="168" rx="9" ry="13" fill="#D2936A"/>
+
+    <!-- Face (warm Filipina features) -->
+    <path d="M132 146 C132 106, 228 106, 228 146 C228 188, 208 222, 180 222 C152 222, 132 188, 132 146 Z" fill="url(#gayaStory_skinGrad)"/>
+
+    <!-- Soft Rosy Sunrise Blush -->
+    <ellipse cx="152" cy="182" rx="12" ry="6.5" fill="#DF8A70" fill-opacity="0.38"/>
+    <ellipse cx="208" cy="182" rx="12" ry="6.5" fill="#DF8A70" fill-opacity="0.38"/>
+
+    <!-- Expressive Arched Brows -->
+    <path d="M145 148 Q158 140 170 146" stroke="#241914" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+    <path d="M190 146 Q202 140 215 148" stroke="#241914" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+
+    <!-- Warm Smiling Almond Eyes -->
+    <ellipse cx="158" cy="162" rx="7.5" ry="6.2" fill="#231814"/>
+    <ellipse cx="202" cy="162" rx="7.5" ry="6.2" fill="#231814"/>
+    <path d="M148 159 Q158 152 168 159" stroke="#18100C" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    <path d="M192 159 Q202 152 212 159" stroke="#18100C" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    <circle cx="160.5" cy="159.5" r="2.2" fill="#FFFFFF"/>
+    <circle cx="204.5" cy="159.5" r="2.2" fill="#FFFFFF"/>
+
+    <!-- Gentle Nose -->
+    <path d="M180 167 Q175 180 180 184 Q185 186 187 183" stroke="#B6744C" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+    <!-- Joyful Warm Smile -->
+    <path d="M164 195 Q180 209 196 195" stroke="#9D4E42" stroke-width="3" fill="#FDFBF7" stroke-linecap="round"/>
+    <path d="M164 195 Q180 201 196 195" stroke="#B85C4E" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+
+    <!-- Sweeping Side-Parted Hair Front -->
+    <path d="M126 154 C122 108, 152 84, 184 86 C218 88, 240 112, 234 156 C224 128, 206 116, 178 118 C154 120, 138 134, 126 154 Z" fill="url(#gayaStory_hairGrad)"/>
+    <!-- Subtle sunlit hair highlight -->
+    <path d="M148 104 Q176 92 206 106" stroke="#6E4E3D" stroke-width="3" stroke-opacity="0.45" fill="none" stroke-linecap="round"/>
+    <!-- Tiny ivory sampaguita blossom tucked behind ear -->
+    <g transform="translate(226, 132)">
+      <circle cx="0" cy="-5" r="4.2" fill="#FDFBF7"/>
+      <circle cx="5" cy="-1" r="4.2" fill="#FDFBF7"/>
+      <circle cx="3" cy="5" r="4.2" fill="#FDFBF7"/>
+      <circle cx="-3" cy="5" r="4.2" fill="#FDFBF7"/>
+      <circle cx="-5" cy="-1" r="4.2" fill="#FDFBF7"/>
+      <circle cx="0" cy="0" r="2.6" fill="#DF9A76"/>
+    </g>
+
+    <!-- Arms holding woven gift basket -->
+    <path d="M116 290 C110 318, 122 336, 146 332" stroke="#D79A70" stroke-width="18" fill="none" stroke-linecap="round"/>
+    <path d="M244 290 C250 318, 238 336, 214 332" stroke="#D79A70" stroke-width="18" fill="none" stroke-linecap="round"/>
+
+    <!-- Cute Mini Coastal Gift Basket in Gaya's Hands -->
+    <g transform="translate(132, 274)">
+      <!-- Tissue paper -->
+      <path d="M14 26 L4 4 L28 16 Z" fill="#FDFBF7" stroke="#D8CFC2" stroke-width="1"/>
+      <path d="M46 22 L52 0 L72 22 Z" fill="#E6EEEC" stroke="#C5D5D2" stroke-width="1"/>
+      <path d="M68 26 L88 6 L84 30 Z" fill="#FDFBF7" stroke="#D8CFC2" stroke-width="1"/>
+      <!-- Mini bottle & choc -->
+      <rect x="30" y="6" width="14" height="28" rx="3" fill="#2D4D3E"/>
+      <rect x="30" y="4" width="14" height="6" rx="1.5" fill="#DF9A76"/>
+      <rect x="52" y="14" width="22" height="18" rx="2" fill="#3B2E26"/>
+      <!-- Basket body -->
+      <path d="M4 26 L92 26 L80 62 C78 65, 74 67, 68 67 L28 67 C22 67, 18 65, 16 62 Z" fill="#C49A6E" stroke="#7B5939" stroke-width="1.6"/>
+      <rect x="0" y="22" width="96" height="9" rx="4.5" fill="#D4AC80" stroke="#7B5939" stroke-width="1.4"/>
+      <line x1="10" y1="38" x2="86" y2="38" stroke="#7B5939" stroke-opacity="0.45" stroke-width="1.2"/>
+      <line x1="14" y1="50" x2="82" y2="50" stroke="#7B5939" stroke-opacity="0.45" stroke-width="1.2"/>
+      <!-- Navy ribbon + bow -->
+      <rect x="6" y="28" width="84" height="5" fill="#1B2A38"/>
+      <g transform="translate(48, 30)">
+        <path d="M0 0 C-10 -8, -16 -1, -10 5 C-5 7, -2 2, 0 0 Z" fill="#1B2A38"/>
+        <path d="M0 0 C10 -8, 16 -1, 10 5 C5 7, 2 2, 0 0 Z" fill="#1B2A38"/>
+        <circle cx="0" cy="0" r="3" fill="#DF9A76"/>
+      </g>
+    </g>
+
+    <!-- Hands gently clasping basket sides -->
+    <ellipse cx="136" cy="316" rx="9" ry="7" fill="#D99E74"/>
+    <ellipse cx="224" cy="316" rx="9" ry="7" fill="#D99E74"/>
+  </g>
+  <circle cx="180" cy="180" r="168" fill="none" stroke="#1B2A38" stroke-width="1.8" stroke-opacity="0.85"/>
+</svg>
+
+            </div>
+            <div class="font-display text-3xl font-medium text-navy leading-tight">Gifting <span class="italic text-apricotDark">by Gaya</span></div>
+            <div class="text-[11px] uppercase tracking-[0.2em] text-espresso/75 mt-1.5 font-medium">Founder &amp; Curator · Ocean City, Maryland</div>
           </div>
         </div>
         <div class="md:col-span-7 space-y-4">
@@ -816,7 +1125,10 @@
   <footer class="bg-linen border-t border-driftwood py-12">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-8 text-sm">
       <div class="sm:col-span-2 space-y-3">
-        <div class="font-display text-2xl font-semibold tracking-[0.06em] uppercase text-navy">First Light Gifting</div>
+        <div class="font-display text-3xl font-semibold tracking-[0.04em] text-navy flex items-baseline gap-2">
+          <span class="uppercase">First Light</span>
+          <span class="italic font-medium text-apricotDark text-2xl">Gifting by Gaya</span>
+        </div>
         <p class="text-muted max-w-sm leading-relaxed">
           Boutique coastal gift baskets curated by Gaya in Ocean City, Maryland. Hand-delivered across OCMD, West Ocean City, Ocean Pines, Berlin, and Fenwick Island.
         </p>
